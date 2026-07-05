@@ -1,0 +1,14 @@
+# .gitignore
+# 个人敏感文件和临时文件不要提交
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.bak
+
+# 个人敏感信息（按需添加）
+# 注意：不要把包含密码、API key、手机号的文件提交到公开仓库
